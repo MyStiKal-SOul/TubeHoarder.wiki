@@ -1,1 +1,14 @@
-..
+The following errors 
+Error 
+
+Example URL entry 
+https://www.youtube.com/watch?v=YeCn3or0XWs&list=PLbpi6ZahtOH7MBdd2q811v_7Tu31vnsyq&index=1
+
+Solution 
+The example URL points to a playlist, and the application isn’t designed to process playlist links. Using it will cause errors and missing data in the report. To fix this, remove the playlist portion of the URL — everything starting with &list. Once that section is deleted, the URL will work correctly.
+
+Incorrect URL
+https://www.youtube.com/watch?v=YeCn3or0XWs&list=PLbpi6ZahtOH7MBdd2q811v_7Tu31vnsyq&index=1
+
+Correct URL
+https://www.youtube.com/watch?v=YeCn3or0XWs

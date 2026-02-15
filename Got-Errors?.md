@@ -1,5 +1,4 @@
-The following errors 
-Error 
+## **[Errno 2] No such file or directory:**
 
 Example URL entry 
 https://www.youtube.com/watch?v=YeCn3or0XWs&list=PLbpi6ZahtOH7MBdd2q811v_7Tu31vnsyq&index=1

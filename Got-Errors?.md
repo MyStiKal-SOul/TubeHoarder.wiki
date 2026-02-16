@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=YeCn3or0XWs&list=PLbpi6ZahtOH7MBdd2q811v_7Tu31vn
 Correct URL
 https://www.youtube.com/watch?v=YeCn3or0XWs
 
-## **Issue: Video codec not supported**
+## Issue: Video codec not supported
 Solution:
 Download VLC Player from https://www.videolan.org/vlc/ and use VLC to play the downloaded videos. 
 

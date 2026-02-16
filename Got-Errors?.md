@@ -15,3 +15,7 @@ https://www.youtube.com/watch?v=YeCn3or0XWs
 ## **Issue: Video codec not supported**
 Solution:
 Download VLC Player from https://www.videolan.org/vlc/ and use VLC to play the downloaded videos. 
+
+## **Issue: The Acquisition Queue is stuck! **
+
+Check for a duplicated URL provided in the URL section. Please double-check the URLs, and if the error persist please submit a issue ticket on my GitHub. 
